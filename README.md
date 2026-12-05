@@ -8,7 +8,7 @@
 
 **Simulate beyond reality**
 
-Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. SIMELVA Studio, laboratuvar düzeneklerinin dijital ikizleriyle sanal ön test, ölçüm karşılaştırması ve kalibrasyon sağlar.
+Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. SIMELVA Studio, laboratuvar düzeneklerinin dijital ikizleriyle sanal test, ölçüm karşılaştırması ve kalibrasyon sağlar.
 
 ## İndir ve kur
 
@@ -20,7 +20,7 @@ Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. 
 
 Kaynak deposunu sorgulayan eski kurulumlardan ilk geçişte bu sayfadaki güncel paketi doğrudan indirin. Yeni sürümler bu dağıtım deposu üzerinden güncelleme denetimi yapar.
 
-**v0.16.0** Nüve TK 120 sahnesini, Weiss Excel ölçüm kayıtlarını, güncellenen nem ve akış modelini ve ASD serpantin kalibrasyonunu içerir.
+**v0.16.1** Excel CSV çıktılarındaki Türkçe karakterleri ve sayı biçimini düzeltir, test adlarını günceller ve ASD örnekleme debisini L/dk olarak gösterir.
 
 ## Destek
 
