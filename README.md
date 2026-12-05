@@ -20,6 +20,8 @@ Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. 
 
 Kaynak deposunu sorgulayan eski kurulumlardan ilk geçişte bu sayfadaki güncel paketi doğrudan indirin. Yeni sürümler bu dağıtım deposu üzerinden güncelleme denetimi yapar.
 
+**v0.16.0** Nüve TK 120 sahnesini, Weiss Excel ölçüm kayıtlarını, güncellenen nem ve akış modelini ve ASD serpantin kalibrasyonunu içerir.
+
 ## Destek
 
 [Güvenlik politikası](SECURITY.md) · [Davranış kuralları](CODE_OF_CONDUCT.md)
