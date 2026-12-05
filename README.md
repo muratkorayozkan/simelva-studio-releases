@@ -1,5 +1,7 @@
 # SIMELVA Studio Releases
 
+![SIMELVA Studio kapağı — iklimlendirme kabini ve dijital ikizinin temsili](assets/cover-simulate-beyond-reality.png)
+
 **Simulate beyond reality**
 
 Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. SIMELVA Studio, laboratuvar düzeneklerinin dijital ikizleriyle sanal ön test, ölçüm karşılaştırması ve kalibrasyon sağlar.
