@@ -1,6 +1,8 @@
 # SIMELVA Studio Releases
 
-<img src="assets/simelva-studio-logo.png" width="96" alt="SIMELVA Studio logosu">
+<p align="center">
+  <img src="assets/simelva-studio-logo.png" width="96" alt="SIMELVA Studio logosu">
+</p>
 
 ![SIMELVA Studio kapağı — iklimlendirme kabini ve dijital ikizinin temsili](assets/cover-simulate-beyond-reality.png)
 
