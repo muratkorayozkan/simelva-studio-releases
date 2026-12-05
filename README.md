@@ -1,5 +1,7 @@
 # SIMELVA Studio Releases
 
+<img src="assets/simelva-studio-logo.png" width="96" alt="SIMELVA Studio logosu">
+
 ![SIMELVA Studio kapağı — iklimlendirme kabini ve dijital ikizinin temsili](assets/cover-simulate-beyond-reality.png)
 
 **Simulate beyond reality**
@@ -15,6 +17,10 @@ Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. 
 - Her paket için SHA-256 özeti aynı sürüm sayfasında yer alır. PowerShell'de `Get-FileHash -Algorithm SHA256 <dosya>` komutuyla kontrol edebilirsiniz.
 
 Kaynak deposunu sorgulayan eski kurulumlardan ilk geçişte bu sayfadaki güncel paketi doğrudan indirin. Yeni sürümler bu dağıtım deposu üzerinden güncelleme denetimi yapar.
+
+## Destek
+
+[Güvenlik politikası](SECURITY.md) · [Davranış kuralları](CODE_OF_CONDUCT.md)
 
 ## Lisans
 
