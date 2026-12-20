@@ -10,7 +10,7 @@
 
 Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. SIMELVA Studio, laboratuvar düzeneklerinin dijital ikizleriyle sanal test, ölçüm karşılaştırması ve kalibrasyon sağlar.
 
-[Windows x64 Setup](https://github.com/muratkorayozkan/simelva-studio-releases/releases/download/v0.19.0/SIMELVA-Studio-v0.19.0-Setup-win-x64.exe) · [Taşınabilir ZIP](https://github.com/muratkorayozkan/simelva-studio-releases/releases/download/v0.19.0/SIMELVA-Studio-v0.19.0-win-x64.zip) · [Tüm sürümler ve SHA-256 özetleri](https://github.com/muratkorayozkan/simelva-studio-releases/releases)
+[Windows x64 Setup](https://github.com/muratkorayozkan/simelva-studio-releases/releases/download/v0.20.0/SIMELVA-Studio-v0.20.0-Setup-win-x64.exe) · [Taşınabilir ZIP](https://github.com/muratkorayozkan/simelva-studio-releases/releases/download/v0.20.0/SIMELVA-Studio-v0.20.0-win-x64.zip) · [Tüm sürümler ve SHA-256 özetleri](https://github.com/muratkorayozkan/simelva-studio-releases/releases)
 
 ## Kurulum ve güncelleme
 
@@ -20,7 +20,16 @@ Bu depo, SIMELVA Studio'nun herkese açık Windows x64 dağıtım sayfasıdır. 
 
 Setup kod imzası içermez. İndirdiğiniz dosyanın özetini PowerShell ile hesaplayıp aynı sürümdeki eşleşen .sha256 dosyasıyla karşılaştırabilirsiniz.
 
-    Get-FileHash -Algorithm SHA256 .\SIMELVA-Studio-v0.19.0-Setup-win-x64.exe
+    Get-FileHash -Algorithm SHA256 .\SIMELVA-Studio-v0.20.0-Setup-win-x64.exe
+
+## v0.20.0 · SO₂ korozyon düzeneği
+
+- SO₂ sahnesinde harici kutunun iç ölçülerinden hacim ve saatlik atmosfer değişimi hesaplanır. İç devirdaim ayrı tutulur.
+- **§6.9 · Hesap ve kanıtlar** ekranında maruziyet, kurutma, toparlanma ve tepki eşiği sınırları incelenebilir.
+- **Boş şablon** ile CSV başlıklarını alın. **CSV incele** ile eksik zaman aralıklarını, sınır dışında geçen tahmini süreleri ve toplam SO₂ maruziyetini görüntüleyin.
+- İlk ve son kontak direncini girerek değişimi mΩ ve yüzde olarak karşılaştırın. JSON kanıt dosyası analiz özetini saklar. Ham CSV’yi ayrıca koruyun.
+
+Hesaplar fiziksel test kayıtlarının değerlendirilmesine yardımcı olur. Tek başına malzeme kaybını veya EN 54-20 uygunluğunu göstermez.
 
 ## v0.19.0 ile gelenler
 
@@ -41,7 +50,7 @@ Setup kod imzası içermez. İndirdiğiniz dosyanın özetini PowerShell ile hes
 | Tepki Eşik Değeri ve Kalibrasyon · Lorenz Test Tüneli | 3B sahne, etkileşimli düzenek anatomisi ve fiziksel test kanıtları |
 | SO₂ Korozyon · Zararlı Gazlar Test Düzeneği | Nüve kabini ve ayrı maruziyet kutusunun 3B görünümü, gereksinimler ve test kanıtları |
 
-Lorenz ve SO₂ için sanal hesap modelleri geliştirme aşamasındadır.
+Lorenz için sanal hesap modeli ve SO₂ için malzeme hasarı tahmini geliştirme aşamasındadır.
 
 ## İlk sanal test
 
